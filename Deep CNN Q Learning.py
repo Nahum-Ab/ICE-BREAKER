@@ -1,0 +1,2 @@
+class Network(nn.Module()):
+    
